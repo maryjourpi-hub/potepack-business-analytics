@@ -1,0 +1,7 @@
+sku,producto,stock,lote,costo,precio_bruto,bodega
+D001,Envase demo A,240,10,8.50,16.24,A1
+D002,Envase demo B,385,10,11.20,21.46,A2
+D003,Envase demo C,120,10,15.30,29.00,B1
+D004,Envase demo D,76,1,19.00,32.48,B2
+D005,Envase demo E,195,10,14.00,13.92,C1
+D006,Envase demo F,450,10,6.20,12.76,C2
